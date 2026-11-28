@@ -8801,5 +8801,25 @@ window.GALLERY_CASES = [
     "addedAt": "2026.11.28",
     "driveId": "15mSywr-YVxTeHv64vsD5ssUYPA2kHqB8",
     "driveUrl": "https://drive.google.com/file/d/15mSywr-YVxTeHv64vsD5ssUYPA2kHqB8/view"
+  },
+  {
+    "id": "433",
+    "xid": "2126638301063020888",
+    "title": "黑丝仙子 里番引流视频",
+    "category": "人物角色",
+    "model": "",
+    "source": "@bikaseman66",
+    "sourceUrl": "https://x.com/bikaseman66/status/2126638301063020888",
+    "image": "https://img.guopeng.ccwu.cc/images/2126638301063020888_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2126638301063020888_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2126638301063020888.mp4",
+    "blurb": "成人动漫引流视频帖，无提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.11.29",
+    "driveId": "1P28eyW3sd8LNj17_SQTfykAx8SgIN5w4",
+    "driveUrl": "https://drive.google.com/file/d/1P28eyW3sd8LNj17_SQTfykAx8SgIN5w4/view"
   }
 ];

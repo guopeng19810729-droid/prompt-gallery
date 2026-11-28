@@ -834,5 +834,16 @@ window.SKILLS = [
     "blurb": "黑五思路：美卡 RedPocket（eBay 约 30 刀一年）或英国 Lebara eSIM 做海外号；Bybit 选台湾、用大陆身份证下卡绑支付；土区 Apple ID + 礼品卡买低价订阅；再配干净住宅 IP 和 Gemini 学生认证。渠道链接在评论一楼。",
     "video": false,
     "addedAt": "2026.11.26"
+  },
+  {
+    "id": "2126490554263371980",
+    "title": "谷歌 Ultra 0 元试用恢复 / 每月送 $100 云赠金",
+    "author": "@fanfankp",
+    "name": "fanfan",
+    "url": "https://x.com/fanfankp/status/2126490554263371980",
+    "group": "资讯收藏",
+    "blurb": "11月28日羊毛汇总：被取消的谷歌 Ultra 号又自动恢复，0 元 12 个月 Pro 恢复到明年 11 月、YouTube 会员同开，被取消过的先查看别急着重买；另提 Google Ultra 20x 每月送 $100 云赠金，可开 GCP 服务器（2 核 16G）。",
+    "video": false,
+    "addedAt": "2026.11.29"
   }
 ];
