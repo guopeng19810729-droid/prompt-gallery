@@ -8821,5 +8821,185 @@ window.GALLERY_CASES = [
     "addedAt": "2026.11.29",
     "driveId": "1P28eyW3sd8LNj17_SQTfykAx8SgIN5w4",
     "driveUrl": "https://drive.google.com/file/d/1P28eyW3sd8LNj17_SQTfykAx8SgIN5w4/view"
+  },
+  {
+    "id": "434",
+    "xid": "2127210457086021760",
+    "title": "@NGUYENVINH270 视频帖",
+    "category": "人物角色",
+    "model": "",
+    "source": "@NGUYENVINH270",
+    "sourceUrl": "https://x.com/NGUYENVINH270/status/2127210457086021760",
+    "image": "https://img.guopeng.ccwu.cc/images/2127210457086021760_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2127210457086021760_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2127210457086021760.mp4",
+    "blurb": "成人视频帖，无提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.02",
+    "driveId": "1yArYqggmny9I0u2ozbc9QjVZJ__gXPZA",
+    "driveUrl": "https://drive.google.com/file/d/1yArYqggmny9I0u2ozbc9QjVZJ__gXPZA/view"
+  },
+  {
+    "id": "435",
+    "xid": "2127288431319613893",
+    "title": "好姐妹 有福同享视频",
+    "category": "人物角色",
+    "model": "",
+    "source": "@f7621433820842f",
+    "sourceUrl": "https://x.com/f7621433820842f/status/2127288431319613893",
+    "image": "https://img.guopeng.ccwu.cc/images/2127288431319613893_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2127288431319613893_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2127288431319613893.mp4",
+    "blurb": "成人视频帖，无提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.02",
+    "driveId": "1-BzuOh-7lgW91C6W7VljKVFtVfiv1sSw",
+    "driveUrl": "https://drive.google.com/file/d/1-BzuOh-7lgW91C6W7VljKVFtVfiv1sSw/view"
+  },
+  {
+    "id": "436",
+    "xid": "2127395922728603992",
+    "title": "女社长 丧智剧情视频",
+    "category": "人物角色",
+    "model": "",
+    "source": "@avzimu18",
+    "sourceUrl": "https://x.com/avzimu18/status/2127395922728603992",
+    "image": "https://img.guopeng.ccwu.cc/images/2127395922728603992_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2127395922728603992_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2127395922728603992.mp4",
+    "blurb": "成人视频帖，无提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.02",
+    "driveId": "1LX-DWtAKEmyMr55cWYJiPvrKOBj_qWBk",
+    "driveUrl": "https://drive.google.com/file/d/1LX-DWtAKEmyMr55cWYJiPvrKOBj_qWBk/view"
+  },
+  {
+    "id": "437",
+    "xid": "2127480721078116559",
+    "title": "社长夫人 作品推广视频",
+    "category": "人物角色",
+    "model": "",
+    "source": "@newhalf_today",
+    "sourceUrl": "https://x.com/newhalf_today/status/2127480721078116559",
+    "image": "https://img.guopeng.ccwu.cc/images/2127480721078116559_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2127480721078116559_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2127480721078116559.mp4",
+    "blurb": "成人视频帖，无提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.02",
+    "driveId": "16PfVH3NLkulGwX5SqGWVn-f7l0qTgjNB",
+    "driveUrl": "https://drive.google.com/file/d/16PfVH3NLkulGwX5SqGWVn-f7l0qTgjNB/view"
+  },
+  {
+    "id": "438",
+    "xid": "2127634783136260406",
+    "title": "@tNguyn208259686 视频帖",
+    "category": "人物角色",
+    "model": "",
+    "source": "@tNguyn208259686",
+    "sourceUrl": "https://x.com/tNguyn208259686/status/2127634783136260406",
+    "image": "https://img.guopeng.ccwu.cc/images/2127634783136260406_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2127634783136260406_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2127634783136260406.mp4",
+    "blurb": "成人视频帖，无提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.02",
+    "driveId": "1MFsKpb5pEo9r3nkOIIkgj0U28X1RK00l",
+    "driveUrl": "https://drive.google.com/file/d/1MFsKpb5pEo9r3nkOIIkgj0U28X1RK00l/view"
+  },
+  {
+    "id": "439",
+    "xid": "2127694854721524007",
+    "title": "背德母子 成人短剧",
+    "category": "人物角色",
+    "model": "",
+    "source": "@MolleurJD",
+    "sourceUrl": "https://x.com/MolleurJD/status/2127694854721524007",
+    "image": "https://img.guopeng.ccwu.cc/images/2127694854721524007_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2127694854721524007_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2127694854721524007.mp4",
+    "blurb": "成人视频帖，无提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.02",
+    "driveId": "1M0nZ8bpGSpy60smWxgqvF1BzGX-ymLiC",
+    "driveUrl": "https://drive.google.com/file/d/1M0nZ8bpGSpy60smWxgqvF1BzGX-ymLiC/view"
+  },
+  {
+    "id": "440",
+    "xid": "2127713666661519499",
+    "title": "薄荷绿丝袜 幻想系列视频",
+    "category": "人物角色",
+    "model": "",
+    "source": "@_YUNNER_",
+    "sourceUrl": "https://x.com/_YUNNER_/status/2127713666661519499",
+    "image": "https://img.guopeng.ccwu.cc/images/2127713666661519499_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2127713666661519499_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2127713666661519499.mp4",
+    "blurb": "成人视频帖，无提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.02",
+    "driveId": "1JgH6Eq5UxH4fzI--Zn-XJ9yby1bJRJFg",
+    "driveUrl": "https://drive.google.com/file/d/1JgH6Eq5UxH4fzI--Zn-XJ9yby1bJRJFg/view"
+  },
+  {
+    "id": "441",
+    "xid": "2127719654336729104",
+    "title": "男娘露出 自慰视频",
+    "category": "人物角色",
+    "model": "",
+    "source": "@bingnaisama",
+    "sourceUrl": "https://x.com/bingnaisama/status/2127719654336729104",
+    "image": "https://img.guopeng.ccwu.cc/images/2127719654336729104_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2127719654336729104_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2127719654336729104.mp4",
+    "blurb": "成人视频帖，无提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.02",
+    "driveId": "1vgWTXrBk18Yjaaj9ifFx7MPWmSrgx_R1",
+    "driveUrl": "https://drive.google.com/file/d/1vgWTXrBk18Yjaaj9ifFx7MPWmSrgx_R1/view"
+  },
+  {
+    "id": "442",
+    "xid": "2127765029131018629",
+    "title": "纯爱男友 视频帖",
+    "category": "人物角色",
+    "model": "",
+    "source": "@ruaruablacked",
+    "sourceUrl": "https://x.com/ruaruablacked/status/2127765029131018629",
+    "image": "https://img.guopeng.ccwu.cc/images/2127765029131018629_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2127765029131018629_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2127765029131018629.mp4",
+    "blurb": "成人视频帖，无提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.02",
+    "driveId": "1mheaWxdq329SlV81ApL6pXSNJwiMPhC3",
+    "driveUrl": "https://drive.google.com/file/d/1mheaWxdq329SlV81ApL6pXSNJwiMPhC3/view"
   }
 ];
