@@ -9001,5 +9001,165 @@ window.GALLERY_CASES = [
     "addedAt": "2026.12.02",
     "driveId": "1mheaWxdq329SlV81ApL6pXSNJwiMPhC3",
     "driveUrl": "https://drive.google.com/file/d/1mheaWxdq329SlV81ApL6pXSNJwiMPhC3/view"
+  },
+  {
+    "id": "443",
+    "xid": "2127924457872281857",
+    "title": "月夜银发东方幻想女性 3D CG 提示词",
+    "category": "人物角色",
+    "model": "",
+    "source": "@liyue_ai",
+    "sourceUrl": "https://x.com/liyue_ai/status/2127924457872281857",
+    "image": "https://img.guopeng.ccwu.cc/images/placeholder-x.png",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/placeholder-x.png"
+    ],
+    "videoUrl": "",
+    "blurb": "9:16 半写实 3D CG 月夜卧室银蓝长发东方幻想女性，选择性光晕与月光质感的生图提示词（纯文本，占位图入库）。",
+    "prompt": "9:16竖版，超高精度风格化半写实3D CG东方幻想女性人像，Stylized Semi-Realistic Anime 3D CG，Ethereal Moonlit Portrait，Cinematic Moonlight Photography，Selective Optical Halation，顶级日系幻想游戏角色电影CG质感。\n\n【人物与五官】\n\n一位25岁的成年东方幻想女性，拥有极其精致柔美的东方动漫化五官，小巧流畅的鹅蛋脸，浅冰蓝色杏眼，纤长细密的睫毛，秀气挺直的鼻梁，柔润的浅玫瑰色嘴唇。\n\n银蓝色及腰长发，蓬松轻盈，略带凌乱的自然微卷，额前细碎刘海自然垂落，发丝具有丰富的深浅银蓝色变化，受月光照射的部分呈现明亮的银白色透光效果。\n\n头部轻轻向一侧倾斜，下巴略微收低，眼睑微垂，安静地注视镜头，眼神清冷、迷离、温柔，带有淡淡的忧郁与慵懒感。\n\n面部采用精致风格化动漫CG美学，皮肤柔润细腻，保留真实面部立体结构，不追求完全真人化。\n\n【服装与身材】\n\n身穿黑色修身丝绸吊带短睡裙，纤细肩带，深V形蕾丝领口，胸前采用精细黑色花卉蕾丝拼接。\n\n人物身材纤细而丰满，胸部饱满自然，胸部轮廓与胸线明显，腰部纤细，胸腰臀比例协调。\n\n黑色丝绸紧密贴合身体自然曲线，领口蕾丝柔软贴合肌肤，腰部形成细腻的贴身褶皱。\n\n裙摆延伸至大腿上部，边缘带有精致黑色蕾丝花纹。\n\n肩部披着一件深蓝紫色半透明蕾丝薄纱睡袍，自然滑落至上臂，轻薄纱料松散垂落在身体两侧。\n\n【人物姿态与镜头】\n\n人物斜坐在银蓝色丝绸床铺上，上半身微微朝镜头转动，肩膀自然放松，头部轻轻侧倾。\n\n一只手自然撑在身体侧后方的床面，身体重心略微后移。\n\n双腿向画面左下方延伸，靠近镜头的大腿明显放大，形成自然的近大远小透视。\n\n采用略低机位的正面偏侧近景构图，人物占据画面主要空间，突出精致侧倾的面部、肩颈曲线、修身服装与前景腿部。\n\n保留强烈但自然的前景透视关系，不采用端正对称的坐姿，不拉远镜头。\n\n【场景与环境】\n\n幽暗的古典欧式月夜卧室，深蓝黑色墙面、古典木质家具、银蓝色丝绸床品。\n\n画面右后方为高大的落地窗，轻薄半透明窗纱自然垂落，窗外隐约可见模糊的夜色。\n\n背景大部分区域保持深邃幽暗，家具细节融入阴影，不突出月亮实体、花卉装饰或复杂建筑结构。\n\n【核心月光｜重点】\n\n整个空间保持深蓝色低照度环境，银白色月光从人物右后方窗户斜向照入，直接照亮人物上半身、胸前肌肤、肩颈、部分脸颊、前景大腿以及银蓝色丝绸床品。\n\n月光照射区域明显明亮，肌肤呈现柔润的乳白色发光质感，胸前与腿部高光局部接近柔和过曝，形成梦幻的银白色月华效果。\n\n受光区域的高光边缘产生细腻柔和的光学扩散，明亮的肌肤与深蓝色暗部形成鲜明对比。\n\n人物背光处保持柔和而深邃的冷蓝色阴影，服装黑色丝绸保留深黑色固有色与细腻的冷色反光。\n\n银蓝色长发在月光下形成明亮的银白色轮廓光，大量纤细发丝自然透光，发丝边缘具有淡淡的柔焦光晕。\n\n朦胧效果仅作用于明亮高光及其边缘，暗部保持深邃，不对整个画面添加统一雾化滤镜。\n\n床面上的局部银白色月光与深色织物形成清晰的明暗层次，光影柔和却具有明显方向感。\n\n【色彩与渲染】\n\n以深午夜蓝、冷黑色、银蓝色与乳白色月光为主要色彩。\n\n背景深暗，人物肌肤明亮，黑色丝绸保留真实黑色，蓝紫色仅作为暗部环境的辅助色彩，不使用全局淡紫色罩染。\n\n局部高光柔化，Selective Bloom，Localized Soft Halation，Luminous Skin Highlights，Cool Moonlit Rim Light，Deep Blue Shadows，Cinematic Chiaroscuro，Soft Highlight Roll-Off。\n\n高精度三维人物建模，精细发丝渲染，真实皮肤次表面散射，柔和乳白色肌肤高光，PBR丝绸与蕾丝材质，电影级全局光照。\n\n整体呈现深邃幽暗的月夜环境与明亮梦幻的人物主体之间的强烈视觉反差。\n\n负面约束： 全局紫色罩染、整图雾化、均匀柔光、过亮背景、低对比度灰蒙画面、明显月亮实体、放射状丁达尔光束、复杂装饰、过度真人化、平面插画、塑料手办感、端正对称坐姿、人物比例失衡、过度锐化、文字、水印。",
+    "nsfw": true,
+    "addedAt": "2026.12.03"
+  },
+  {
+    "id": "444",
+    "xid": "2128154822113423501",
+    "title": "装 find-skills 插件让 Muse 自己找技能",
+    "category": "AI工具",
+    "model": "",
+    "source": "@777iiikk",
+    "sourceUrl": "https://x.com/777iiikk/status/2128154822113423501",
+    "image": "https://img.guopeng.ccwu.cc/images/2128154822113423501_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2128154822113423501_0.jpg"
+    ],
+    "videoUrl": "",
+    "blurb": "卧槽！装完这个免费插件，我的 Muse 学会自己找外挂了 🤯  装完 find-skills 才发现，以前翻几十页仓库、装一个报一个错有多离谱。这玩意相当于给 Muse 接了个免费的技能应用商店，全程两条命令。  工作流对比一下就懂了： ❌ 以前：人肉找轮子 → 盲装 → 报错 → 卸掉重找  ✅ 现在：跟 Muse 说需求 → 自动搜  → 按安装量挑头部技能 → 装完直接干活  最爽的是不用赌运气：比如 Anthropic 官方的 pdf 技能 23.5 万安装量摆在那，  Muse 先看口碑数据再动手，基本告",
+    "prompt": "",
+    "nsfw": false,
+    "addedAt": "2026.12.03",
+    "driveId": "1NpN8FkQHj2OVakhClcY-ZCnBj5D9Pgc5",
+    "driveUrl": "https://drive.google.com/file/d/1NpN8FkQHj2OVakhClcY-ZCnBj5D9Pgc5/view"
+  },
+  {
+    "id": "445",
+    "xid": "2128048944899109281",
+    "title": "Google QR SMS Helper：绕过谷歌扫码短信验证",
+    "category": "AI工具",
+    "model": "",
+    "source": "@jackluos3lpo",
+    "sourceUrl": "https://x.com/jackluos3lpo/status/2128048944899109281",
+    "image": "https://img.guopeng.ccwu.cc/images/2128048944899109281_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2128048944899109281_0.jpg"
+    ],
+    "videoUrl": "",
+    "blurb": "今天全网都在哀嚎谷歌强制扫码发短信验证 绑了 +86 的号直接卡死发不出去  突然想起来，前阵子我正好推过这个开源项目：Google QR SMS Helper 当时推它的时候才几百颗星，实在太有用，现在都快上万 🌟 了  这玩意是个开源的 Chrome 扩展，专治谷歌桌面端这种不讲道理的跨设备扫码验证  只要网页弹窗逼你扫码向境外发短信，它能直接帮你一键降级 强行切回老老实实的“输手机号收 6 位短信验证码”，甚至连语音电话验证都能调出来，+86 手机号直接正常接收  而且它不是乱改环境的野路子，底层是通过模拟 ",
+    "prompt": "",
+    "nsfw": false,
+    "addedAt": "2026.12.03",
+    "driveId": "1PIqDcAZllKVBQNPpBE1Qy3EG0572n4-M",
+    "driveUrl": "https://drive.google.com/file/d/1PIqDcAZllKVBQNPpBE1Qy3EG0572n4-M/view"
+  },
+  {
+    "id": "446",
+    "xid": "2127745741657694223",
+    "title": "Gemini 4 Neon 优化 MiniMax H3 视频生成提速 2.25 倍",
+    "category": "AI工具",
+    "model": "",
+    "source": "@studio_yebisu",
+    "sourceUrl": "https://x.com/studio_yebisu/status/2127745741657694223",
+    "image": "https://img.guopeng.ccwu.cc/images/2127745741657694223_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2127745741657694223_0.jpg"
+    ],
+    "videoUrl": "",
+    "blurb": "Gemini 4 NeonでMiniMax H3 動画生成パイプラインを全面最適化したら、5秒 768x1344 が 80.3秒 → 35.7秒（2.25倍速 / Dense比 2.82倍速）まで短縮できた。  特に効果があった5点 1. 24GB向けの4K行QKVチャンク分割を撤廃し単一GEMM＋非コピーSol-Attn化 2. 外側層とmlp.fc2をINT8 ConvRotで保護しつつ中間層をNVFP4化したハイブリッド量子化（SwiGLU+fc2が約2倍速） 3. SM120向けTriton融合カーネル（R",
+    "prompt": "",
+    "nsfw": false,
+    "addedAt": "2026.12.03",
+    "driveId": "1vG-nAHIA-_mM41yeMwUQXvZ2neXRFDu0",
+    "driveUrl": "https://drive.google.com/file/d/1vG-nAHIA-_mM41yeMwUQXvZ2neXRFDu0/view"
+  },
+  {
+    "id": "447",
+    "xid": "2127607173895143523",
+    "title": "韩系小碎花户外花园真人写真提示词",
+    "category": "摄影写真",
+    "model": "",
+    "source": "@kanamilinda",
+    "sourceUrl": "https://x.com/kanamilinda/status/2127607173895143523",
+    "image": "https://img.guopeng.ccwu.cc/images/2127607173895143523_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2127607173895143523_0.jpg"
+    ],
+    "videoUrl": "",
+    "blurb": "9:16 真人超写实时尚人像：白色碎花雪纺裙、户外花园阳台、低机位仰视、韩系淡妆。",
+    "prompt": "9:16竖版构图，真人超写实摄影，顶级时尚人像摄影，户外花园写真，电影级光影，高清细节。\n\n1. 人物主体\n\n一位年轻成年东亚女性，五官精致秀气，鹅蛋脸，柔和的下颌线，白皙细腻的皮肤，深棕色清澈眼睛，自然微笑，带有一丝妩媚和温柔的眼神。\n\n黑色偏深棕的长发，自然蓬松，带有轻微卷曲，发丝垂落肩头和背部，额前有轻薄的空气刘海。\n\n精致韩系淡妆，柔和眼线，微微上扬的眼尾，粉嫩腮红，水润豆沙粉唇妆。\n\n2. 服装设计\n\n穿着一件白色碎花短款雪纺连衣裙。\n\n裙子采用轻盈半透明雪纺面料，浅色细碎花纹，荷叶边短袖设计，深V领口，胸前交叉绑带装饰，精致蕾丝花边。\n\n腰部自然收紧，裙摆采用多层轻盈荷叶边设计，整体呈现浪漫、甜美又略带性感的韩系约会穿搭。\n\n3. 人物身材与姿态\n\n身材匀称修长，腰部纤细，肩颈线条优雅，胸腰臀比例自然协调，腿部线条流畅。\n\n人物身体微微向镜头前倾，一只手自然扶在栏杆上，另一只手轻轻搭在大腿侧面。\n\n身体呈现自然的S形曲线，肩膀略微前倾，头部轻轻侧转，眼睛自然注视镜头。\n\n姿态放松、自信、妩媚，不僵硬，不刻意摆拍。\n\n4. 摄影角度与构图\n\n采用明显的低机位仰视摄影角度。\n\n摄影机位于人物腰部以下，镜头向上倾斜约20至30度。\n\n人物上半身和面部处于视觉中心，适当展示腰部、裙摆及腿部线条。\n\n使用35mm人像摄影视角，近距离拍摄，具有自然的空间透视感。\n\n人物比例真实，不出现夸张广角畸变。\n\n5. 环境背景\n\n场景为阳光充足的户外花园阳台。\n\n周围布满茂密的绿色树叶和植物，阳光从树叶间隙穿透，形成自然的光斑。\n\n背景可以看到蓝色天空、远处建筑和深色金属栏杆。\n\n背景采用浅景深虚化，形成柔和的绿色散景。\n\n6. 光线与摄影质感\n\n明亮的自然日光，侧逆光照射人物发丝，形成柔和的轮廓光。\n\n人物面部采用柔和补光，皮肤保留真实纹理、细微毛孔和自然明暗过渡。\n\n整体色彩清透，绿色背景与白色服装形成鲜明对比。\n\n商业时尚摄影，85mm人像镜头质感，电影级色彩调色，真实摄影，不要插画，不要塑料皮肤，细节丰富。",
+    "nsfw": false,
+    "addedAt": "2026.12.03",
+    "driveId": "1DTuqkHqFhGcaj2pgpa77BcoK47SKI_RN",
+    "driveUrl": "https://drive.google.com/file/d/1DTuqkHqFhGcaj2pgpa77BcoK47SKI_RN/view"
+  },
+  {
+    "id": "448",
+    "xid": "2127750597269246352",
+    "title": "nihui 的 MiniMax-H3 ncnn Vulkan 本地推理版",
+    "category": "AI工具",
+    "model": "",
+    "source": "@linlin454136",
+    "sourceUrl": "https://x.com/linlin454136/status/2127750597269246352",
+    "image": "https://img.guopeng.ccwu.cc/images/2127750597269246352_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2127750597269246352_0.jpg",
+      "https://img.guopeng.ccwu.cc/images/2127750597269246352_1.jpg",
+      "https://img.guopeng.ccwu.cc/images/2127750597269246352_2.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2127750597269246352.mp4",
+    "blurb": "卧槽！！国产开源传奇大神 nihui（ncnn 作者）这次真把老黄的桌子给掀了——居然直接手搓出了 MiniMax-H3 的纯血 ncnn Vulkan 推理版，不量化、不阉割画质，连 AMD、Intel、Mac 甚至支持 Vulkan 的核显都能在本地直接出「带立体声音效」的高清大片！！🤯🔥  很多人第一反应肯定是：足足 128GB 的 BF16 满血音视频大模型，核显和小显存凭啥跑得动？！去扒了一遍底层实现，硬核得让人头皮发麻： ▸ 内存黑魔法拉满：完整保留 BF16 文本/DiT 与 FP32 视觉/VAE ",
+    "prompt": "",
+    "nsfw": false,
+    "addedAt": "2026.12.03",
+    "driveId": "1ikYTU-9SIoXB7Tds2xZbfMic2-JbVGuK",
+    "driveUrl": "https://drive.google.com/file/d/1ikYTU-9SIoXB7Tds2xZbfMic2-JbVGuK/view"
+  },
+  {
+    "id": "449",
+    "xid": "2127675723561554223",
+    "title": "Tailscale 开源 tailcat：免登录 WireGuard 打洞直连",
+    "category": "AI工具",
+    "model": "",
+    "source": "@mingzi206",
+    "sourceUrl": "https://x.com/mingzi206/status/2127675723561554223",
+    "image": "https://img.guopeng.ccwu.cc/images/2127675723561554223_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2127675723561554223_0.jpg"
+    ],
+    "videoUrl": "",
+    "blurb": "想象一下：两台完全不在一个局域网的机器，没公网 IP、没装 frp、甚至连账号都不用登、root 权限也不用给，丢一串暗号过去，直接建立 WireGuard 端到端加密直连  这就是 Tailscale 官方开源的 1.1 万 Star 神器 tailcat——直接把自家最值钱的加密打洞引擎抠出来，做成了一个免登录、免配置的纯用户态单文件  以前临时连测试机、同事电脑或租来的云端 GPU，要么折腾半天端口转发，要么拉进账号还得改系统路由表。现在一行命令吐暗号，打洞成功跑满 P2P，打不通自动走 DERP 保底：  ",
+    "prompt": "",
+    "nsfw": false,
+    "addedAt": "2026.12.03",
+    "driveId": "1L8ozuOHGxANhLGx3uYvJjctOKNGfKN2K",
+    "driveUrl": "https://drive.google.com/file/d/1L8ozuOHGxANhLGx3uYvJjctOKNGfKN2K/view"
+  },
+  {
+    "id": "450",
+    "xid": "2127720860098470090",
+    "title": "@VictoriousJ_ 视频帖",
+    "category": "人物角色",
+    "model": "",
+    "source": "@VictoriousJ_",
+    "sourceUrl": "https://x.com/VictoriousJ_/status/2127720860098470090",
+    "image": "https://img.guopeng.ccwu.cc/images/2127720860098470090_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2127720860098470090_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2127720860098470090.mp4",
+    "blurb": "成人向视频帖，无提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.03",
+    "driveId": "1ugJuo4FSGFIVEZYTvn9wYOfBIPSMKUQr",
+    "driveUrl": "https://drive.google.com/file/d/1ugJuo4FSGFIVEZYTvn9wYOfBIPSMKUQr/view"
   }
 ];

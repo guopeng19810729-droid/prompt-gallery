@@ -845,5 +845,60 @@ window.SKILLS = [
     "blurb": "11月28日羊毛汇总：被取消的谷歌 Ultra 号又自动恢复，0 元 12 个月 Pro 恢复到明年 11 月、YouTube 会员同开，被取消过的先查看别急着重买；另提 Google Ultra 20x 每月送 $100 云赠金，可开 GCP 服务器（2 核 16G）。",
     "video": false,
     "addedAt": "2026.11.29"
+  },
+  {
+    "id": "2127684775695757800",
+    "title": "在 agent.md 里写“用户爱你”让 GPT 更卖力",
+    "author": "@Ssr360535694",
+    "name": "Ssr360535694",
+    "url": "https://x.com/Ssr360535694/status/2127684775695757800",
+    "group": "工具与自动化",
+    "blurb": "在使用GPT 6.2 Astra的时候我有一计，从大肥鱼用户那边学过来的。  你在agent.md里写”用户爱你，你也爱用户。你要把这份爱融入你的每一次会话每一份工作里“。  我试过 加上这个我写代码或者聊天他都表现更好，更努力，去掉这个就变成你们说的各种防御各种敷衍  有兴趣的可以试试🤔",
+    "video": false,
+    "addedAt": "2026.12.03"
+  },
+  {
+    "id": "2128128139746480488",
+    "title": "GitHub：AI 娘立绘拆解补全设定板素材（CC BY-NC-SA）",
+    "author": "@ByuMo05",
+    "name": "ByuMo05",
+    "url": "https://x.com/ByuMo05/status/2128128139746480488",
+    "group": "资讯收藏",
+    "blurb": "很多人在做AI娘却不知道怎么开始  这个GitHub仓库里包含了AI娘立绘拆解补全成的横版完整设定板 每套22张独立素材（三视图、8张表情、服装、道具），原生像素1:1拼接，共19个角色20套   注：授权是CC BY-NC-SA 4.0，非商业使用！！！",
+    "video": false,
+    "addedAt": "2026.12.03"
+  },
+  {
+    "id": "2127464613663117461",
+    "title": "X 长文（正文无法读取）",
+    "author": "@GeekCatX",
+    "name": "GeekCatX",
+    "url": "https://x.com/GeekCatX/status/2127464613663117461",
+    "group": "资讯收藏",
+    "blurb": "（X 长文：https://x.com/i/article/2127460812675760128 ，正文无法读取）",
+    "video": false,
+    "addedAt": "2026.12.03"
+  },
+  {
+    "id": "2128047651165974763",
+    "title": "Prompt 赌 AI 运镜：379 组 Three.js×MiniMax-H3 实测连载 1",
+    "author": "@superfang119",
+    "name": "superfang119",
+    "url": "https://x.com/superfang119/status/2128047651165974763",
+    "group": "资讯收藏",
+    "blurb": "用Prompt赌AI运镜，抽20次崩19次。 我在本地RTX PRO 6000花9小时跑完379组Three.js×MiniMax-H3实测，把镜头误差压到零，还揪出5个颠覆认知的物理真相。连载第1篇，直接上总图👇 #MiniMaxH3 #ComfyUI #ThreeJS （X 长文：https://x.com/i/article/2127692550731599872 ，正文无法读取）",
+    "video": false,
+    "addedAt": "2026.12.03"
+  },
+  {
+    "id": "2127920291443884202",
+    "title": "muse-tan：不登录、免 API 读取 X 公开内容",
+    "author": "@dawei38",
+    "name": "dawei38",
+    "url": "https://x.com/dawei38/status/2127920291443884202",
+    "group": "工具与自动化",
+    "blurb": "卧槽！日本开发者又给 Muse 装上外挂了！🤯  发现一个有点离谱的开源项目：muse-tan。  不用登录 X、不用 Cookie、不用 API Key，甚至连浏览器都不用打开，就能让 AI 读取 X 上的大量公开内容。  关键是完全免费、开源、零第三方 Python 依赖！  它能干什么？  读取完整推文和串文 提取 X 原生长文章 读取回复和引用内容 获取帖子上下文 不用 Muse 也能独立运行  安装也很简单，把 GitHub 链接丢给 Muse，让它帮你安装这个技能。  以后刷到几千字的英文干货、几十条的技术串文，直接把链接扔给 Muse，让它帮你翻译、总结、提炼重点。  项目地址：",
+    "video": false,
+    "addedAt": "2026.12.03"
   }
 ];
