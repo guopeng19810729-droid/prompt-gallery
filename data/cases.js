@@ -9161,5 +9161,25 @@ window.GALLERY_CASES = [
     "addedAt": "2026.12.03",
     "driveId": "1ugJuo4FSGFIVEZYTvn9wYOfBIPSMKUQr",
     "driveUrl": "https://drive.google.com/file/d/1ugJuo4FSGFIVEZYTvn9wYOfBIPSMKUQr/view"
+  },
+  {
+    "id": "451",
+    "xid": "2128156988622446814",
+    "title": "@MissLunaLustX 视频帖",
+    "category": "人物角色",
+    "model": "",
+    "source": "@MissLunaLustX",
+    "sourceUrl": "https://x.com/MissLunaLustX/status/2128156988622446814",
+    "image": "https://img.guopeng.ccwu.cc/images/2128156988622446814_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2128156988622446814_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2128156988622446814.mp4",
+    "blurb": "成人向视频帖，无提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.04",
+    "driveId": "1CHer-byuwOzGLyGlTOIfWfadQsEkP4wj",
+    "driveUrl": "https://drive.google.com/file/d/1CHer-byuwOzGLyGlTOIfWfadQsEkP4wj/view"
   }
 ];
