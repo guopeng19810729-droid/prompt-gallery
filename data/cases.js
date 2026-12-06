@@ -9181,5 +9181,46 @@ window.GALLERY_CASES = [
     "addedAt": "2026.12.04",
     "driveId": "1CHer-byuwOzGLyGlTOIfWfadQsEkP4wj",
     "driveUrl": "https://drive.google.com/file/d/1CHer-byuwOzGLyGlTOIfWfadQsEkP4wj/view"
+  },
+  {
+    "id": "452",
+    "xid": "2129452088639807641",
+    "title": "@maobao_ai 用 Muse 复刻抖音爆款",
+    "category": "AI视频",
+    "model": "",
+    "source": "@maobao_ai",
+    "sourceUrl": "https://x.com/maobao_ai/status/2129452088639807641",
+    "image": "https://img.guopeng.ccwu.cc/images/2129452088639807641_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2129452088639807641_0.jpg",
+      "https://img.guopeng.ccwu.cc/images/2129452088639807641_1.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2129452088639807641.mp4",
+    "blurb": "抖音 7 秒爆款（48 万赞、13 万转发）用 Muse 完整复刻，15 秒精剪版；全程无提示词，只用中文对话完成，附完整流程与素材（线程）。",
+    "prompt": "",
+    "nsfw": false,
+    "addedAt": "2026.12.07",
+    "driveId": "1C7W_X7NfYCfhDnhunRwfd7nvdguvTq9G",
+    "driveUrl": "https://drive.google.com/file/d/1C7W_X7NfYCfhDnhunRwfd7nvdguvTq9G/view"
+  },
+  {
+    "id": "453",
+    "xid": "2129239464732192970",
+    "title": "@Nudesmoviex6 视频帖",
+    "category": "人物角色",
+    "model": "",
+    "source": "@Nudesmoviex6",
+    "sourceUrl": "https://x.com/Nudesmoviex6/status/2129239464732192970",
+    "image": "https://img.guopeng.ccwu.cc/images/2129239464732192970_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2129239464732192970_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2129239464732192970.mp4",
+    "blurb": "成人向视频帖，无提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.07",
+    "driveId": "1aGyHHoibfCHwKYmnieK4AcM3HUjdBcot",
+    "driveUrl": "https://drive.google.com/file/d/1aGyHHoibfCHwKYmnieK4AcM3HUjdBcot/view"
   }
 ];
