@@ -9222,5 +9222,25 @@ window.GALLERY_CASES = [
     "addedAt": "2026.12.07",
     "driveId": "1aGyHHoibfCHwKYmnieK4AcM3HUjdBcot",
     "driveUrl": "https://drive.google.com/file/d/1aGyHHoibfCHwKYmnieK4AcM3HUjdBcot/view"
+  },
+  {
+    "id": "454",
+    "xid": "2129738817951469817",
+    "title": "@yinqi_xiaoxue 视频帖",
+    "category": "人物角色",
+    "model": "",
+    "source": "@yinqi_xiaoxue",
+    "sourceUrl": "https://x.com/yinqi_xiaoxue/status/2129738817951469817",
+    "image": "https://img.guopeng.ccwu.cc/images/2129738817951469817_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2129738817951469817_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2129738817951469817.mp4",
+    "blurb": "成人向视频帖，无提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.08",
+    "driveId": "10WT6IAG7qW_PVQj98JAzmm4M_9skE5c9",
+    "driveUrl": "https://drive.google.com/file/d/10WT6IAG7qW_PVQj98JAzmm4M_9skE5c9/view"
   }
 ];
