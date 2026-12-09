@@ -9242,5 +9242,128 @@ window.GALLERY_CASES = [
     "addedAt": "2026.12.08",
     "driveId": "10WT6IAG7qW_PVQj98JAzmm4M_9skE5c9",
     "driveUrl": "https://drive.google.com/file/d/10WT6IAG7qW_PVQj98JAzmm4M_9skE5c9/view"
+  },
+  {
+    "id": "455",
+    "xid": "2128953836840866180",
+    "title": "@id_late 视频帖",
+    "category": "人物角色",
+    "model": "",
+    "source": "@id_late",
+    "sourceUrl": "https://x.com/id_late/status/2128953836840866180",
+    "image": "https://img.guopeng.ccwu.cc/images/2128953836840866180_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2128953836840866180_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2128953836840866180.mp4",
+    "blurb": "成人向视频帖，无提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.10",
+    "driveId": "1V2PNE5PnSi7MuFmksIFpRyVLW0qoEXb2",
+    "driveUrl": "https://drive.google.com/file/d/1V2PNE5PnSi7MuFmksIFpRyVLW0qoEXb2/view"
+  },
+  {
+    "id": "456",
+    "xid": "2130074515686486522",
+    "title": "@id_late 视频帖",
+    "category": "人物角色",
+    "model": "",
+    "source": "@id_late",
+    "sourceUrl": "https://x.com/id_late/status/2130074515686486522",
+    "image": "https://img.guopeng.ccwu.cc/images/2130074515686486522_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2130074515686486522_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2130074515686486522.mp4",
+    "blurb": "成人向视频帖，无提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.10",
+    "driveId": "1FpPXYpWqL34spcV_MxHDlQg-Iw6u02u5",
+    "driveUrl": "https://drive.google.com/file/d/1FpPXYpWqL34spcV_MxHDlQg-Iw6u02u5/view"
+  },
+  {
+    "id": "457",
+    "xid": "2129656344794021901",
+    "title": "@id_late 视频帖",
+    "category": "人物角色",
+    "model": "",
+    "source": "@id_late",
+    "sourceUrl": "https://x.com/id_late/status/2129656344794021901",
+    "image": "https://img.guopeng.ccwu.cc/images/2129656344794021901_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2129656344794021901_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2129656344794021901.mp4",
+    "blurb": "成人向视频帖，无提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.10",
+    "driveId": "10MCmdobshMf6ZymKHxqDMbbsJTtBcB-F",
+    "driveUrl": "https://drive.google.com/file/d/10MCmdobshMf6ZymKHxqDMbbsJTtBcB-F/view"
+  },
+  {
+    "id": "458",
+    "xid": "2092948131491258710",
+    "title": "@0Xwomen0 视频帖",
+    "category": "人物角色",
+    "model": "",
+    "source": "@0Xwomen0",
+    "sourceUrl": "https://x.com/0Xwomen0/status/2092948131491258710",
+    "image": "https://img.guopeng.ccwu.cc/images/2092948131491258710_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2092948131491258710_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2092948131491258710.mp4",
+    "blurb": "成人向视频帖，无提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.10",
+    "driveId": "1SGG_upOBad0uotgsUifN4i8JTxzAPUHh",
+    "driveUrl": "https://drive.google.com/file/d/1SGG_upOBad0uotgsUifN4i8JTxzAPUHh/view"
+  },
+  {
+    "id": "459",
+    "xid": "2130497981598314567",
+    "title": "@jiojio2026 DJ Nightclub AI 视频",
+    "category": "人物角色",
+    "model": "",
+    "source": "@jiojio2026",
+    "sourceUrl": "https://x.com/jiojio2026/status/2130497981598314567",
+    "image": "https://img.guopeng.ccwu.cc/images/2130497981598314567_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2130497981598314567_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2130497981598314567.mp4",
+    "blurb": "成人向 AI 生成视频（作者称用 ChatGPT/Gemini/Grok/ComfyUI 出图），未给提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.10",
+    "driveId": "1DOROJsUdN3zPPgBpNDbLmLjI7u07rFtn",
+    "driveUrl": "https://drive.google.com/file/d/1DOROJsUdN3zPPgBpNDbLmLjI7u07rFtn/view"
+  },
+  {
+    "id": "460",
+    "xid": "2130237035977789505",
+    "title": "国内手机注册 72 个 Gmail 的流程",
+    "category": "AI工具",
+    "model": "",
+    "source": "@xiaoxiaodong",
+    "sourceUrl": "https://x.com/xiaoxiaodong/status/2130237035977789505",
+    "image": "https://img.guopeng.ccwu.cc/images/2130237035977789505_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2130237035977789505_0.jpg",
+      "https://img.guopeng.ccwu.cc/images/2130237035977789505_1.jpg",
+      "https://img.guopeng.ccwu.cc/images/2130237035977789505_2.png",
+      "https://img.guopeng.ccwu.cc/images/2130237035977789505_3.png"
+    ],
+    "videoUrl": "",
+    "blurb": "@xiaoxiaodong 分享老号带新号、立即开双重验证、补齐安全设置来稳定注册 Gmail/Claude 账号的流程（截图），无提示词。",
+    "prompt": "",
+    "nsfw": false,
+    "addedAt": "2026.12.10",
+    "driveId": "14VF1VRVckHA37UvXP0kJyVBbeaniJKVl",
+    "driveUrl": "https://drive.google.com/file/d/14VF1VRVckHA37UvXP0kJyVBbeaniJKVl/view"
   }
 ];
