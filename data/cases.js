@@ -9365,5 +9365,124 @@ window.GALLERY_CASES = [
     "addedAt": "2026.12.10",
     "driveId": "14VF1VRVckHA37UvXP0kJyVBbeaniJKVl",
     "driveUrl": "https://drive.google.com/file/d/14VF1VRVckHA37UvXP0kJyVBbeaniJKVl/view"
+  },
+  {
+    "id": "461",
+    "xid": "2130249229897781488",
+    "title": "@Misha1182368 成人向调教文案视频帖",
+    "category": "真人视频",
+    "model": "",
+    "source": "@Misha1182368",
+    "sourceUrl": "https://x.com/Misha1182368/status/2130249229897781488",
+    "image": "https://img.guopeng.ccwu.cc/images/2130249229897781488_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2130249229897781488_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2130249229897781488.mp4",
+    "blurb": "成人向真人视频帖（M 向调教文案），无提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.11",
+    "driveId": "1eOVkAS5QTPpGENgV1OxVWbWtviWwBT7N",
+    "driveUrl": "https://drive.google.com/file/d/1eOVkAS5QTPpGENgV1OxVWbWtviWwBT7N/view"
+  },
+  {
+    "id": "462",
+    "xid": "2130985702477455852",
+    "title": "@Misha1182368 成人向连麦视频帖",
+    "category": "真人视频",
+    "model": "",
+    "source": "@Misha1182368",
+    "sourceUrl": "https://x.com/Misha1182368/status/2130985702477455852",
+    "image": "https://img.guopeng.ccwu.cc/images/2130985702477455852_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2130985702477455852_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2130985702477455852.mp4",
+    "blurb": "成人向真人视频帖（连麦/女喘），无提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.11",
+    "driveId": "1uIzQtfXYBmWKaPFFF45qARSgLAw9iLoV",
+    "driveUrl": "https://drive.google.com/file/d/1uIzQtfXYBmWKaPFFF45qARSgLAw9iLoV/view"
+  },
+  {
+    "id": "463",
+    "xid": "2130578009371664445",
+    "title": "@Misha1182368 成人向剧情视频帖",
+    "category": "真人视频",
+    "model": "",
+    "source": "@Misha1182368",
+    "sourceUrl": "https://x.com/Misha1182368/status/2130578009371664445",
+    "image": "https://img.guopeng.ccwu.cc/images/2130578009371664445_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2130578009371664445_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2130578009371664445.mp4",
+    "blurb": "成人向真人视频帖（调教剧情），无提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.11",
+    "driveId": "16piSoXS9hqfwF0m842b40Kv1w3veJ0YC",
+    "driveUrl": "https://drive.google.com/file/d/16piSoXS9hqfwF0m842b40Kv1w3veJ0YC/view"
+  },
+  {
+    "id": "464",
+    "xid": "2130520313293381792",
+    "title": "爆火的安室奈美惠舞蹈视频（二创素材）",
+    "category": "真人视频",
+    "model": "",
+    "source": "@JunjunAi123",
+    "sourceUrl": "https://x.com/JunjunAi123/status/2130520313293381792",
+    "image": "https://img.guopeng.ccwu.cc/images/2130520313293381792_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2130520313293381792_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2130520313293381792.mp4",
+    "blurb": "@JunjunAi123 码住一天 158W 播放的安室奈美惠舞蹈视频，作为 AI 二创素材，评论未含提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": false,
+    "addedAt": "2026.12.11",
+    "driveId": "1W1iXdvl54JNaSIoM5OWEaHch_2KZZ2CS",
+    "driveUrl": "https://drive.google.com/file/d/1W1iXdvl54JNaSIoM5OWEaHch_2KZZ2CS/view"
+  },
+  {
+    "id": "465",
+    "xid": "2130352947586535859",
+    "title": "中兴 F50 刷 OpenWrt + eSIM 做纯净家宽防 Claude Code 封号",
+    "category": "AI工具",
+    "model": "",
+    "source": "@hackerxiao",
+    "sourceUrl": "https://x.com/hackerxiao/status/2130352947586535859",
+    "image": "https://img.guopeng.ccwu.cc/images/2130352947586535859_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2130352947586535859_0.jpg",
+      "https://img.guopeng.ccwu.cc/images/2130352947586535859_1.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2130352947586535859.mp4",
+    "blurb": "@hackerxiao 用中兴 F50 插小白卡、让 Gemini 4 帮刷 OpenWrt、写入 dtcpay eSIM，让热点变纯净家宽来防 Claude Code 封号（视频+截图），无提示词。",
+    "prompt": "",
+    "nsfw": false,
+    "addedAt": "2026.12.11",
+    "driveId": "1Z1EHy5BA7nSPHcAn_9Esra9vQZ1tgCSd",
+    "driveUrl": "https://drive.google.com/file/d/1Z1EHy5BA7nSPHcAn_9Esra9vQZ1tgCSd/view"
+  },
+  {
+    "id": "466",
+    "xid": "2130548542171447739",
+    "title": "GPT 免费档写实东亚女性阳台浇花人像提示词",
+    "category": "人物角色",
+    "model": "",
+    "source": "@airekeblz",
+    "sourceUrl": "https://x.com/airekeblz/status/2130548542171447739",
+    "image": "https://img.guopeng.ccwu.cc/images/placeholder-x.png",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/placeholder-x.png"
+    ],
+    "videoUrl": "",
+    "blurb": "@airekeblz 分享的 GPT 免费档写实人像（东亚女性阳台浇花、灰色背心）提示词，纯文本，占位图入库。",
+    "prompt": "Photorealistic portrait of a beautiful adult East Asian woman in her late twenties, full bust, tall nine-head proportions, slim waist and long slender legs, wearing a thin grey tank top, watering plants on a sunny balcony, gentle relaxed expression, vertical composition",
+    "nsfw": true,
+    "addedAt": "2026.12.11"
   }
 ];
