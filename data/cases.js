@@ -9484,5 +9484,25 @@ window.GALLERY_CASES = [
     "prompt": "Photorealistic portrait of a beautiful adult East Asian woman in her late twenties, full bust, tall nine-head proportions, slim waist and long slender legs, wearing a thin grey tank top, watering plants on a sunny balcony, gentle relaxed expression, vertical composition",
     "nsfw": true,
     "addedAt": "2026.12.11"
+  },
+  {
+    "id": "467",
+    "xid": "2131236267325293047",
+    "title": "Gemini Enterprise 智能体内测申请入口",
+    "category": "AI工具",
+    "model": "",
+    "source": "@0xjackkk",
+    "sourceUrl": "https://x.com/0xjackkk/status/2131236267325293047",
+    "image": "https://img.guopeng.ccwu.cc/images/2131236267325293047_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2131236267325293047_0.jpg"
+    ],
+    "videoUrl": "",
+    "blurb": "@0xjackkk 提醒尽快申请谷歌 Gemini Enterprise 智能体（Gemini Team 逐步放号），附申请页截图，无提示词。",
+    "prompt": "",
+    "nsfw": false,
+    "addedAt": "2026.12.12",
+    "driveId": "1tCvWq5GNT7IGngsQTrnp86ujXfqVkRAD",
+    "driveUrl": "https://drive.google.com/file/d/1tCvWq5GNT7IGngsQTrnp86ujXfqVkRAD/view"
   }
 ];
