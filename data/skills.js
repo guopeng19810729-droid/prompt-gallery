@@ -944,5 +944,16 @@ window.SKILLS = [
     "blurb": "开源 100 个运镜提示词并逐个具象化演示（X 长文）。",
     "video": false,
     "addedAt": "2026.12.10"
+  },
+  {
+    "id": "2133018909049815108",
+    "title": "DeepSeek 1214 破甲版体验：未解之谜、玄学与 LTX",
+    "author": "@ai_xiaomu",
+    "name": "黄小木",
+    "url": "https://x.com/ai_xiaomu/status/2133018909049815108",
+    "group": "资讯收藏",
+    "blurb": "我玩了一晚上 deepseek 1214 破甲版，就是 2 个字，震惊，什么十大未解之谜啊，玄学啊，扔子啊，ltx 啊，还有很多不能讲的东西。\n\n为了科普下破甲模型有多牛比了，今天发一点能发的东西出来给大家看看。",
+    "video": false,
+    "addedAt": "2026.12.18"
   }
 ];
