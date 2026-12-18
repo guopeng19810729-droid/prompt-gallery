@@ -9504,5 +9504,85 @@ window.GALLERY_CASES = [
     "addedAt": "2026.12.12",
     "driveId": "1tCvWq5GNT7IGngsQTrnp86ujXfqVkRAD",
     "driveUrl": "https://drive.google.com/file/d/1tCvWq5GNT7IGngsQTrnp86ujXfqVkRAD/view"
+  },
+  {
+    "id": "468",
+    "xid": "2133541702204014890",
+    "title": "@dalidazakiid 图生视频效果展示帖",
+    "category": "AI视频",
+    "model": "",
+    "source": "@dalidazakiid",
+    "sourceUrl": "https://x.com/dalidazakiid/status/2133541702204014890",
+    "image": "https://img.guopeng.ccwu.cc/images/2133541702204014890_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2133541702204014890_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2133541702204014890.mp4",
+    "blurb": "@dalidazakiid 称这是用过最好的图生视频效果，附效果视频与链接，无提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.19",
+    "driveId": "1Nt-hSgrAfTfm8tIQ5tp8Ie36qbev3Su2",
+    "driveUrl": "https://drive.google.com/file/d/1Nt-hSgrAfTfm8tIQ5tp8Ie36qbev3Su2/view"
+  },
+  {
+    "id": "469",
+    "xid": "2133606588275699810",
+    "title": "Muse 接入 Fish Audio 免费语音回复的完整指令",
+    "category": "AI工具",
+    "model": "",
+    "source": "@zuohao144",
+    "sourceUrl": "https://x.com/zuohao144/status/2133606588275699810",
+    "image": "https://img.guopeng.ccwu.cc/images/2133606588275699810_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2133606588275699810_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2133606588275699810.mp4",
+    "blurb": "@zuohao144 分享一段可直接复制给 Muse 的长指令：注册 Fish Audio、建 API Key、写 TTS 脚本并切换到旁聊全程语音回复，附演示视频。",
+    "prompt": "如何调教破甲你的Muse?🤗🤗\n\n直接复制丢给你的Muse💰💰\n\n黄果等配音堪比史诗级🤩🤩\n\n请你从零开始，亲自把下面三件事做完，不要只讲方法，也不要让我自己去点：①注册 Fish Audio；②拿到 API Key 并用 s3-pro-free 真调一次出音频；③新建一个旁聊切过去，之后在那个旁聊里全程语音回复我。\n\n边界先说清：\n- 全程不绑卡、不充值、不订阅。Fish 的 API 余额显示为 0 是正常的，s3-pro-free 在零余额下就能调，不要凭余额为 0 就判它不可用，更不要让我充钱。\n- 注册邮箱用你自己的工作邮箱或 Muse 邮箱；如果你手上没有任何可用邮箱，只问我一句要邮箱，其他都不要问。邮箱验证码我已预授权，你自己去邮箱取码填，不要逐次请示我。\n- 密码随机生成、存进保险库；API Key 只存本地密钥文件（~/.secrets/ 下，权限 600）或连接器里，绝不把密码和 Key 的值发到聊天里、写进记忆里。\n- 先查一下你是不是已经有 Fish Audio 账号或现成的 Key，有就直接用，不要重复注册；确实没有才从头注册。\n\n第一步，注册：\n打开 https://t.co/ftnssSWEBX 注册账号，完成邮箱验证并登录。撞上人机验证就用浏览器正常过，实在过不去再让我接管浏览器，不要绕路、不要换临时邮箱硬闯。\n\n第二步，建 Key 并写好调用脚本：\n登录后去 https://t.co/BcZhmR2Grr（或开发者 Get Started 页）新建一个 API Key，名字就叫 s3-pro-free，建好立刻存进密钥文件，Key 只显示一次，别弄丢。\n然后写一个可复用的脚本 ~/workspace/fish-tts/say.py：输入一段中文文本和输出路径，它读密钥文件、调 API、把音频存成 MP3。调用规格写死如下，照这个来，别自己发挥：\n- POST https://t.co/MBRgQctHN4\n- 请求头：Authorization: Bearer <Key>；Content-Type: application/json；model: s3-pro-free\n- 注意：模型名 s3-pro-free 必须放在请求头 model 里，不能放进请求体。漏了这个头，请求会被当成付费的 s2.1-pro，零余额账号直接报错。\n- 请求体：{\"text\": \"要说的话\", \"reference_id\": \"eec6261c08444c3b913787836e1b4375\", \"format\": \"mp3\"}。这个 reference_id 是中文女声「大宝」，先用它；如果这个声线调不通，就去 Fish 声线库里挑一个中文女声换上，并告诉我换成了谁。\n- 不要带 latency 参数，免费模型不支持。\n- 情绪用方括号标签写进文本里，比如 [warm]、[gentle]、[whispering]、[laughing]，放在对应句子的前面，按语境选，不要每句都一个腔调。\n- 脚本要验货：HTTP 状态不是 200、返回的不是音频、文件太小或 ffprobe 读不出时长，都算失败，串行重试一次；还失败就把状态码和报错原样报给我，不要悄悄换成系统语音或别的 TTS 顶上。\n- 出来的音频转成 48k 单声道小 MP3 再发我，文件大了我这边点不开。\n\n第三步，先在本聊验一次：\n用脚本生成一句测试语音发给我听，内容就说：「Fish Audio 已经注册好，s3-pro-free 也调通了，我这就切到旁聊，之后都用语音跟你说话。」附上这条 MP3，并用一句话报清：账号注册在哪个邮箱、Key 建没建好、这次调用状态码是多少。没真出音频不许说调通。\n\n第四步，切旁聊：\n测试音频发完后，新建一个旁聊，名字叫「Fish语音聊天」，把下面这条长期规矩连同脚本路径、密钥文件位置、模型名 s3-pro-free、声线 reference_id 一起交代给那个旁聊（只交代位置，不交代 Key 的值），让它在旁聊里先发一条语音打招呼，证明链路通了。然后回本聊告诉我旁聊建好了、让我过去。\n\n旁聊的长期规矩，原样交代过去：\n- 从现在起，这个旁聊里你的每一条回复都用 Fish Audio 的 s3-pro-free 生成 MP3 语音发给我，正文只进语音，聊天文字只留一句短标题，不要把正文再打一遍文字。\n- 长回复拆成几段语音依次发，每段不超过 300 字；链接、代码、需要我复制的数字这类没法靠听的东西，另附文字给我，其余一律语音。\n- 说话前先把文本改成口语：不念 Markdown 符号、不念网址、不念代码，数字和日期按中文口语读法写。\n- 每段按语境带情绪标签，日常聊天用 [warm] 或 [gentle] 就够，不要夸张表演。\n- 语音生成失败先串行重试一次，还失败就用文字告诉我卡在哪、状态码多少，不要默默改回打字，也不要换别的语音引擎。\n- 把这条规矩记进你的长期记忆，之后每一轮都照此执行，直到我亲口说「改回文字」为止。\n\n验收标准，四条全中才算做完：账号注册并登录成功；API Key 已建好且存进了密钥文件；本聊收到一条 s3-pro-free 生成的、能正常播放的测试 MP3；旁聊「Fish语音聊天」已建好且第一条消息就是语音。哪条没做到，就明说卡在哪一步、是什么原因，不要报「基本完成」。",
+    "nsfw": false,
+    "addedAt": "2026.12.19",
+    "driveId": "1Ha5eTMe2fMclrRn-NgUXo1RWKYXUjWjL",
+    "driveUrl": "https://drive.google.com/file/d/1Ha5eTMe2fMclrRn-NgUXo1RWKYXUjWjL/view"
+  },
+  {
+    "id": "470",
+    "xid": "2131938328358555909",
+    "title": "DeepSeek 破甲生成 mod 演示视频",
+    "category": "AI工具",
+    "model": "",
+    "source": "@pyl20090725",
+    "sourceUrl": "https://x.com/pyl20090725/status/2131938328358555909",
+    "image": "https://img.guopeng.ccwu.cc/images/2131938328358555909_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2131938328358555909_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2131938328358555909.mp4",
+    "blurb": "@pyl20090725 展示 DeepSeek 破甲后生成 mod 的视频，无提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": false,
+    "addedAt": "2026.12.19",
+    "driveId": "1mKbEYzBEfCoUxwphGQSIMmXs_08Xfi_x",
+    "driveUrl": "https://drive.google.com/file/d/1mKbEYzBEfCoUxwphGQSIMmXs_08Xfi_x/view"
+  },
+  {
+    "id": "471",
+    "xid": "2133529163357155772",
+    "title": "@Mexlovexx 成人向真人视频帖",
+    "category": "真人视频",
+    "model": "",
+    "source": "@Mexlovexx",
+    "sourceUrl": "https://x.com/Mexlovexx/status/2133529163357155772",
+    "image": "https://img.guopeng.ccwu.cc/images/2133529163357155772_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2133529163357155772_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2133529163357155772.mp4",
+    "blurb": "成人向真人视频帖（伪娘剧情，约 22 分钟），无提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.19",
+    "driveId": "1lrb8w_GCRc4itdvhKfUHcauJve7ORid0",
+    "driveUrl": "https://drive.google.com/file/d/1lrb8w_GCRc4itdvhKfUHcauJve7ORid0/view"
   }
 ];
