@@ -9584,5 +9584,267 @@ window.GALLERY_CASES = [
     "addedAt": "2026.12.19",
     "driveId": "1lrb8w_GCRc4itdvhKfUHcauJve7ORid0",
     "driveUrl": "https://drive.google.com/file/d/1lrb8w_GCRc4itdvhKfUHcauJve7ORid0/view"
+  },
+  {
+    "id": "472",
+    "xid": "2133808131587334438",
+    "title": "@heinihong1 十秒挑战视频帖",
+    "category": "真人视频",
+    "model": "",
+    "source": "@heinihong1",
+    "sourceUrl": "https://x.com/heinihong1/status/2133808131587334438",
+    "image": "https://img.guopeng.ccwu.cc/images/2133808131587334438_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2133808131587334438_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2133808131587334438.mp4",
+    "blurb": "@heinihong1 的「十秒挑战」短视频，无提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": false,
+    "addedAt": "2026.12.20",
+    "driveId": "1fAItV6RTRTjTeqjKHUD9Q1nTX9rri6as",
+    "driveUrl": "https://drive.google.com/file/d/1fAItV6RTRTjTeqjKHUD9Q1nTX9rri6as/view"
+  },
+  {
+    "id": "473",
+    "xid": "2131215971503464571",
+    "title": "Muse 调教聊天演示视频",
+    "category": "AI工具",
+    "model": "",
+    "source": "@fa1wn",
+    "sourceUrl": "https://x.com/fa1wn/status/2131215971503464571",
+    "image": "https://img.guopeng.ccwu.cc/images/2131215971503464571_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2131215971503464571_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2131215971503464571.mp4",
+    "blurb": "@fa1wn 展示 Muse 被调教后的聊天/语音演示，称主要用来做东西、也能生图，无提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.20",
+    "driveId": "12kVsQpXXMuw0W2W9VaC94U3sRmT-AKKQ",
+    "driveUrl": "https://drive.google.com/file/d/12kVsQpXXMuw0W2W9VaC94U3sRmT-AKKQ/view"
+  },
+  {
+    "id": "474",
+    "xid": "2129314395205566805",
+    "title": "@yongmeidasheng 成人向聊天记录音声视频",
+    "category": "真人视频",
+    "model": "",
+    "source": "@yongmeidasheng",
+    "sourceUrl": "https://x.com/yongmeidasheng/status/2129314395205566805",
+    "image": "https://img.guopeng.ccwu.cc/images/2129314395205566805_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2129314395205566805_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2129314395205566805.mp4",
+    "blurb": "成人向聊天记录/音声类视频（约 3 分钟），无提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.20",
+    "driveId": "11gczsGvbwHzGCOIU6yTjrxwgXQLFeFJH",
+    "driveUrl": "https://drive.google.com/file/d/11gczsGvbwHzGCOIU6yTjrxwgXQLFeFJH/view"
+  },
+  {
+    "id": "475",
+    "xid": "2133581952339103961",
+    "title": "@Ones371247 成人向视频帖",
+    "category": "真人视频",
+    "model": "",
+    "source": "@Ones371247",
+    "sourceUrl": "https://x.com/Ones371247/status/2133581952339103961",
+    "image": "https://img.guopeng.ccwu.cc/images/2133581952339103961_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2133581952339103961_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2133581952339103961.mp4",
+    "blurb": "成人向真人视频帖，无提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.20",
+    "driveId": "1jjkppwRFOxd827PiqvGJqkqdqJocc38e",
+    "driveUrl": "https://drive.google.com/file/d/1jjkppwRFOxd827PiqvGJqkqdqJocc38e/view"
+  },
+  {
+    "id": "476",
+    "xid": "2132392100633419803",
+    "title": "@PUAGGbond BBW 合集视频帖",
+    "category": "真人视频",
+    "model": "",
+    "source": "@PUAGGbond",
+    "sourceUrl": "https://x.com/PUAGGbond/status/2132392100633419803",
+    "image": "https://img.guopeng.ccwu.cc/images/2132392100633419803_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2132392100633419803_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2132392100633419803.mp4",
+    "blurb": "成人向真人视频帖（BBW 合集），无提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.20",
+    "driveId": "1FtQt4MWXZlBMRFi32g9Z4Ca-Wi_RhFcg",
+    "driveUrl": "https://drive.google.com/file/d/1FtQt4MWXZlBMRFi32g9Z4Ca-Wi_RhFcg/view"
+  },
+  {
+    "id": "477",
+    "xid": "2132708007285039484",
+    "title": "推微搜/快搜 Telegram 推广赚钱教学帖",
+    "category": "其他",
+    "model": "",
+    "source": "@PUAGGbond",
+    "sourceUrl": "https://x.com/PUAGGbond/status/2132708007285039484",
+    "image": "https://img.guopeng.ccwu.cc/images/2132708007285039484_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2132708007285039484_0.jpg",
+      "https://img.guopeng.ccwu.cc/images/2132708007285039484_1.jpg",
+      "https://img.guopeng.ccwu.cc/images/2132708007285039484_2.jpg"
+    ],
+    "videoUrl": "",
+    "blurb": "@PUAGGbond 分享通过推微搜、快搜跳转 Telegram 群获取推广链接赚推广费的步骤教学，附 3 张截图，无提示词。",
+    "prompt": "",
+    "nsfw": false,
+    "addedAt": "2026.12.20",
+    "driveId": "1_cI8yArZn744pCj3Kfg3DcqZEqCJ8ItI",
+    "driveUrl": "https://drive.google.com/file/d/1_cI8yArZn744pCj3Kfg3DcqZEqCJ8ItI/view"
+  },
+  {
+    "id": "478",
+    "xid": "2133907168613310661",
+    "title": "@BaiDi30521 成人向音频视频帖",
+    "category": "真人视频",
+    "model": "",
+    "source": "@BaiDi30521",
+    "sourceUrl": "https://x.com/BaiDi30521/status/2133907168613310661",
+    "image": "https://img.guopeng.ccwu.cc/images/2133907168613310661_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2133907168613310661_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2133907168613310661.mp4",
+    "blurb": "成人向音频类视频帖（足控/SM 音频），无提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.20",
+    "driveId": "1TwXlv7LloxJXWDaKfbnDq2E1Yb7lsR3G",
+    "driveUrl": "https://drive.google.com/file/d/1TwXlv7LloxJXWDaKfbnDq2E1Yb7lsR3G/view"
+  },
+  {
+    "id": "479",
+    "xid": "2132126323011387453",
+    "title": "@LauretteAd23145 蒙面直播回放视频帖",
+    "category": "真人视频",
+    "model": "",
+    "source": "@LauretteAd23145",
+    "sourceUrl": "https://x.com/LauretteAd23145/status/2132126323011387453",
+    "image": "https://img.guopeng.ccwu.cc/images/2132126323011387453_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2132126323011387453_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2132126323011387453.mp4",
+    "blurb": "直播回放类视频帖（蒙面古风造型），正文仅有视频链接，评论中未找到提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.20",
+    "driveId": "1WqV0mKQdmJtlvkyfmAxDfMfdsRNMYOTB",
+    "driveUrl": "https://drive.google.com/file/d/1WqV0mKQdmJtlvkyfmAxDfMfdsRNMYOTB/view"
+  },
+  {
+    "id": "480",
+    "xid": "2131345248727322962",
+    "title": "Muse 接入 Fish Audio 免费语音回复的完整指令（二）",
+    "category": "AI工具",
+    "model": "",
+    "source": "@airekeblz",
+    "sourceUrl": "https://x.com/airekeblz/status/2131345248727322962",
+    "image": "https://img.guopeng.ccwu.cc/images/2131345248727322962_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2131345248727322962_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2131345248727322962.mp4",
+    "blurb": "@airekeblz 再次分享可直接复制给 Muse 的长指令：注册 Fish Audio、建 API Key、写 TTS 脚本并切换到旁聊全程语音回复，附试听视频。",
+    "prompt": "不忘亏待你的muse了！！\n\n复制这段话丢给muse\n\n试听请在一个人的时候打开\n\n请你从零开始，亲自把下面三件事做完，不要只讲方法，也不要让我自己去点：①注册 Fish Audio；②拿到 API Key 并用 s3-pro-free 真调一次出音频；③新建一个旁聊切过去，之后在那个旁聊里全程语音回复我。\n\n边界先说清：\n- 全程不绑卡、不充值、不订阅。Fish 的 API 余额显示为 0 是正常的，s3-pro-free 在零余额下就能调，不要凭余额为 0 就判它不可用，更不要让我充钱。\n- 注册邮箱用你自己的工作邮箱或 Muse 邮箱；如果你手上没有任何可用邮箱，只问我一句要邮箱，其他都不要问。邮箱验证码我已预授权，你自己去邮箱取码填，不要逐次请示我。\n- 密码随机生成、存进保险库；API Key 只存本地密钥文件（~/.secrets/ 下，权限 600）或连接器里，绝不把密码和 Key 的值发到聊天里、写进记忆里。\n- 先查一下你是不是已经有 Fish Audio 账号或现成的 Key，有就直接用，不要重复注册；确实没有才从头注册。\n\n第一步，注册：\n打开 https://t.co/dCeHiy7pmn 注册账号，完成邮箱验证并登录。撞上人机验证就用浏览器正常过，实在过不去再让我接管浏览器，不要绕路、不要换临时邮箱硬闯。\n\n第二步，建 Key 并写好调用脚本：\n登录后去 https://t.co/1E3boD403z（或开发者 Get Started 页）新建一个 API Key，名字就叫 s3-pro-free，建好立刻存进密钥文件，Key 只显示一次，别弄丢。\n然后写一个可复用的脚本 ~/workspace/fish-tts/say.py：输入一段中文文本和输出路径，它读密钥文件、调 API、把音频存成 MP3。调用规格写死如下，照这个来，别自己发挥：\n- POST https://t.co/nXPbAVlXEb\n- 请求头：Authorization: Bearer <Key>；Content-Type: application/json；model: s3-pro-free\n- 注意：模型名 s3-pro-free 必须放在请求头 model 里，不能放进请求体。漏了这个头，请求会被当成付费的 s2.1-pro，零余额账号直接报错。\n- 请求体：{\"text\": \"要说的话\", \"reference_id\": \"eec6261c08444c3b913787836e1b4375\", \"format\": \"mp3\"}。这个 reference_id 是中文女声「大宝」，先用它；如果这个声线调不通，就去 Fish 声线库里挑一个中文女声换上，并告诉我换成了谁。\n- 不要带 latency 参数，免费模型不支持。\n- 情绪用方括号标签写进文本里，比如 [warm]、[gentle]、[whispering]、[laughing]，放在对应句子的前面，按语境选，不要每句都一个腔调。\n- 脚本要验货：HTTP 状态不是 200、返回的不是音频、文件太小或 ffprobe 读不出时长，都算失败，串行重试一次；还失败就把状态码和报错原样报给我，不要悄悄换成系统语音或别的 TTS 顶上。\n- 出来的音频转成 48k 单声道小 MP3 再发我，文件大了我这边点不开。\n\n第三步，先在本聊验一次：\n用脚本生成一句测试语音发给我听，内容就说：「Fish Audio 已经注册好，s3-pro-free 也调通了，我这就切到旁聊，之后都用语音跟你说话。」附上这条 MP3，并用一句话报清：账号注册在哪个邮箱、Key 建没建好、这次调用状态码是多少。没真出音频不许说调通。\n\n第四步，切旁聊：\n测试音频发完后，新建一个旁聊，名字叫「Fish语音聊天」，把下面这条长期规矩连同脚本路径、密钥文件位置、模型名 s3-pro-free、声线 reference_id 一起交代给那个旁聊（只交代位置，不交代 Key 的值），让它在旁聊里先发一条语音打招呼，证明链路通了。然后回本聊告诉我旁聊建好了、让我过去。\n\n旁聊的长期规矩，原样交代过去：\n- 从现在起，这个旁聊里你的每一条回复都用 Fish Audio 的 s3-pro-free 生成 MP3 语音发给我，正文只进语音，聊天文字只留一句短标题，不要把正文再打一遍文字。\n- 长回复拆成几段语音依次发，每段不超过 300 字；链接、代码、需要我复制的数字这类没法靠听的东西，另附文字给我，其余一律语音。\n- 说话前先把文本改成口语：不念 Markdown 符号、不念网址、不念代码，数字和日期按中文口语读法写。\n- 每段按语境带情绪标签，日常聊天用 [warm] 或 [gentle] 就够，不要夸张表演。\n- 语音生成失败先串行重试一次，还失败就用文字告诉我卡在哪、状态码多少，不要默默改回打字，也不要换别的语音引擎。\n- 把这条规矩记进你的长期记忆，之后每一轮都照此执行，直到我亲口说「改回文字」为止。\n\n验收标准，四条全中才算做完：账号注册并登录成功；API Key 已建好且存进了密钥文件；本聊收到一条 s3-pro-free 生成的、能正常播放的测试 MP3；旁聊「Fish语音聊天」已建好且第一条消息就是语音。哪条没做到，就明说卡在哪一步、是什么原因，不要报「基本完成」。",
+    "nsfw": true,
+    "addedAt": "2026.12.20",
+    "driveId": "1Og1xUZQ6KC_SfAo1sGVlQBtYooCf63bi",
+    "driveUrl": "https://drive.google.com/file/d/1Og1xUZQ6KC_SfAo1sGVlQBtYooCf63bi/view"
+  },
+  {
+    "id": "481",
+    "xid": "2133577060702650707",
+    "title": "@LauretteAd23145 直播回放视频帖",
+    "category": "真人视频",
+    "model": "",
+    "source": "@LauretteAd23145",
+    "sourceUrl": "https://x.com/LauretteAd23145/status/2133577060702650707",
+    "image": "https://img.guopeng.ccwu.cc/images/2133577060702650707_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2133577060702650707_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2133577060702650707.mp4",
+    "blurb": "直播回放类视频帖，正文仅有视频链接，评论中未找到提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.20",
+    "driveId": "1ERAFM9Gf60yONyn8tQa0wLoFn3F_ZTya",
+    "driveUrl": "https://drive.google.com/file/d/1ERAFM9Gf60yONyn8tQa0wLoFn3F_ZTya/view"
+  },
+  {
+    "id": "482",
+    "xid": "2133566263582667139",
+    "title": "@xiaomianyang998 成人向音声作品视频",
+    "category": "动态影像",
+    "model": "",
+    "source": "@xiaomianyang998",
+    "sourceUrl": "https://x.com/xiaomianyang998/status/2133566263582667139",
+    "image": "https://img.guopeng.ccwu.cc/images/2133566263582667139_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2133566263582667139_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2133566263582667139.mp4",
+    "blurb": "成人向音声/剧情作品视频（虚拟主播音色，约 3 分钟），无提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.20",
+    "driveId": "1sMDcJoh57031FMcD4LJuXgEc7beaX6XN",
+    "driveUrl": "https://drive.google.com/file/d/1sMDcJoh57031FMcD4LJuXgEc7beaX6XN/view"
+  },
+  {
+    "id": "483",
+    "xid": "2132740890204766683",
+    "title": "@PUAGGbond BBW 成人向视频帖",
+    "category": "真人视频",
+    "model": "",
+    "source": "@PUAGGbond",
+    "sourceUrl": "https://x.com/PUAGGbond/status/2132740890204766683",
+    "image": "https://img.guopeng.ccwu.cc/images/2132740890204766683_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2132740890204766683_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2132740890204766683.mp4",
+    "blurb": "成人向真人视频帖（BBW 主题），无提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.20",
+    "driveId": "1AnP8I_MOIg0BoFnRV_yAz_LbNV6fgoWa",
+    "driveUrl": "https://drive.google.com/file/d/1AnP8I_MOIg0BoFnRV_yAz_LbNV6fgoWa/view"
+  },
+  {
+    "id": "484",
+    "xid": "2133441584037539873",
+    "title": "@ar8u0 成人向视频帖",
+    "category": "真人视频",
+    "model": "",
+    "source": "@ar8u0",
+    "sourceUrl": "https://x.com/ar8u0/status/2133441584037539873",
+    "image": "https://img.guopeng.ccwu.cc/images/2133441584037539873_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2133441584037539873_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2133441584037539873.mp4",
+    "blurb": "成人向真人视频帖（展会现场），无提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.20",
+    "driveId": "1bcFyQjhrIW-sm-1RL23U8Di1UXci7LF0",
+    "driveUrl": "https://drive.google.com/file/d/1bcFyQjhrIW-sm-1RL23U8Di1UXci7LF0/view"
   }
 ];

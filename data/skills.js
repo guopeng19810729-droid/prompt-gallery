@@ -955,5 +955,16 @@ window.SKILLS = [
     "blurb": "我玩了一晚上 deepseek 1214 破甲版，就是 2 个字，震惊，什么十大未解之谜啊，玄学啊，扔子啊，ltx 啊，还有很多不能讲的东西。\n\n为了科普下破甲模型有多牛比了，今天发一点能发的东西出来给大家看看。",
     "video": false,
     "addedAt": "2026.12.18"
+  },
+  {
+    "id": "2133487367906542050",
+    "title": "「真的无审查」AI 项目 GitHub 链接分享",
+    "author": "@0xluffy_eth",
+    "name": "路飞 🏴‍☠️ AI 研究员🧐",
+    "url": "https://x.com/0xluffy_eth/status/2133487367906542050",
+    "group": "资讯收藏",
+    "blurb": "@0xluffy_eth 推荐 GitHub 项目 51bodila/all-uncensored-ai（号称无审查 AI），称再见 Anthropic、OpenAI 和 Google。链接：https://github.com/51bodila/all-uncensored-ai",
+    "video": false,
+    "addedAt": "2026.12.20"
   }
 ];
