@@ -9846,5 +9846,145 @@ window.GALLERY_CASES = [
     "addedAt": "2026.12.20",
     "driveId": "1bcFyQjhrIW-sm-1RL23U8Di1UXci7LF0",
     "driveUrl": "https://drive.google.com/file/d/1bcFyQjhrIW-sm-1RL23U8Di1UXci7LF0/view"
+  },
+  {
+    "id": "485",
+    "xid": "2135007864104382709",
+    "title": "@sny1025 成人向真人视频帖",
+    "category": "真人视频",
+    "model": "",
+    "source": "@sny1025",
+    "sourceUrl": "https://x.com/sny1025/status/2135007864104382709",
+    "image": "https://img.guopeng.ccwu.cc/images/2135007864104382709_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2135007864104382709_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2135007864104382709.mp4",
+    "blurb": "成人向真人视频帖（约 34 秒），无提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.22",
+    "driveId": "1cNGTlhoykSRdyHlhyHy7vimgJoAIpNbU",
+    "driveUrl": "https://drive.google.com/file/d/1cNGTlhoykSRdyHlhyHy7vimgJoAIpNbU/view"
+  },
+  {
+    "id": "486",
+    "xid": "2134656431630803167",
+    "title": "@Carly172Fitness 成人向产品演示视频",
+    "category": "真人视频",
+    "model": "",
+    "source": "@Carly172Fitness",
+    "sourceUrl": "https://x.com/Carly172Fitness/status/2134656431630803167",
+    "image": "https://img.guopeng.ccwu.cc/images/2134656431630803167_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2134656431630803167_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2134656431630803167.mp4",
+    "blurb": "成人向产品演示/带货视频（约 2 分钟），无提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.22",
+    "driveId": "1KxdO7dfpGNupTByiYbkohD8AiEsQrMe-",
+    "driveUrl": "https://drive.google.com/file/d/1KxdO7dfpGNupTByiYbkohD8AiEsQrMe-/view"
+  },
+  {
+    "id": "487",
+    "xid": "2134982238295216555",
+    "title": "@Lostwind10 成人向字幕视频帖",
+    "category": "真人视频",
+    "model": "",
+    "source": "@Lostwind10",
+    "sourceUrl": "https://x.com/Lostwind10/status/2134982238295216555",
+    "image": "https://img.guopeng.ccwu.cc/images/2134982238295216555_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2134982238295216555_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2134982238295216555.mp4",
+    "blurb": "成人向真人视频帖（带字幕与内心独白，约 65 秒），无提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.22",
+    "driveId": "1tXXtTdjlVgCns9towxddXuOQVISJ98Dv",
+    "driveUrl": "https://drive.google.com/file/d/1tXXtTdjlVgCns9towxddXuOQVISJ98Dv/view"
+  },
+  {
+    "id": "488",
+    "xid": "2130987346082587085",
+    "title": "@_nnn666_ 成人向真人视频帖",
+    "category": "真人视频",
+    "model": "",
+    "source": "@_nnn666_",
+    "sourceUrl": "https://x.com/_nnn666_/status/2130987346082587085",
+    "image": "https://img.guopeng.ccwu.cc/images/2130987346082587085_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2130987346082587085_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2130987346082587085.mp4",
+    "blurb": "成人向真人视频帖（约 67 秒），无提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.22",
+    "driveId": "1AWz0MVteNTnSdJKnuJWj_rLHriC-CjMt",
+    "driveUrl": "https://drive.google.com/file/d/1AWz0MVteNTnSdJKnuJWj_rLHriC-CjMt/view"
+  },
+  {
+    "id": "489",
+    "xid": "2134714397155307755",
+    "title": "@Cuong60632578 成人向真人视频帖",
+    "category": "真人视频",
+    "model": "",
+    "source": "@Cuong60632578",
+    "sourceUrl": "https://x.com/Cuong60632578/status/2134714397155307755",
+    "image": "https://img.guopeng.ccwu.cc/images/2134714397155307755_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2134714397155307755_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2134714397155307755.mp4",
+    "blurb": "成人向真人视频帖（约 31 秒），正文仅链接，评论中未见提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.22",
+    "driveId": "1XjSuAZmUUtbCzgObgv8RckkrAhOb5oUn",
+    "driveUrl": "https://drive.google.com/file/d/1XjSuAZmUUtbCzgObgv8RckkrAhOb5oUn/view"
+  },
+  {
+    "id": "490",
+    "xid": "2133722955272352211",
+    "title": "中国移动 App 自带游戏加速器演示",
+    "category": "AI工具",
+    "model": "",
+    "source": "@fv1Bp3sFLp30295",
+    "sourceUrl": "https://x.com/fv1Bp3sFLp30295/status/2133722955272352211",
+    "image": "https://img.guopeng.ccwu.cc/images/2133722955272352211_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2133722955272352211_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2133722955272352211.mp4",
+    "blurb": "@fv1Bp3sFLp30295 演示中国移动 App 自带的游戏加速器，称可加速 Claude 等服务且出口为美国原生 IP，无提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": false,
+    "addedAt": "2026.12.22",
+    "driveId": "1YtIyuvPEP3-Vts0zz4wZPqUyeuI9tofI",
+    "driveUrl": "https://drive.google.com/file/d/1YtIyuvPEP3-Vts0zz4wZPqUyeuI9tofI/view"
+  },
+  {
+    "id": "491",
+    "xid": "2134549258829504844",
+    "title": "@Cuong60632578 真人视频帖",
+    "category": "真人视频",
+    "model": "",
+    "source": "@Cuong60632578",
+    "sourceUrl": "https://x.com/Cuong60632578/status/2134549258829504844",
+    "image": "https://img.guopeng.ccwu.cc/images/2134549258829504844_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2134549258829504844_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2134549258829504844.mp4",
+    "blurb": "@Cuong60632578 的真人短视频（约 39 秒），正文仅链接，评论中未见提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.22",
+    "driveId": "1kdFGE42ebCK-WXwryADhmd00S6_7IC7c",
+    "driveUrl": "https://drive.google.com/file/d/1kdFGE42ebCK-WXwryADhmd00S6_7IC7c/view"
   }
 ];
