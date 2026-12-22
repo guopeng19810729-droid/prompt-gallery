@@ -9986,5 +9986,85 @@ window.GALLERY_CASES = [
     "addedAt": "2026.12.22",
     "driveId": "1kdFGE42ebCK-WXwryADhmd00S6_7IC7c",
     "driveUrl": "https://drive.google.com/file/d/1kdFGE42ebCK-WXwryADhmd00S6_7IC7c/view"
+  },
+  {
+    "id": "492",
+    "xid": "2129482109211627769",
+    "title": "@hollynureyevgou 成人向真人视频帖",
+    "category": "真人视频",
+    "model": "",
+    "source": "@hollynureyevgou",
+    "sourceUrl": "https://x.com/hollynureyevgou/status/2129482109211627769",
+    "image": "https://img.guopeng.ccwu.cc/images/2129482109211627769_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2129482109211627769_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2129482109211627769.mp4",
+    "blurb": "成人向真人视频帖（约 31 秒），正文仅链接，评论中未见提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.23",
+    "driveId": "1kZtWdW6apvAxaqdO7-hejeZrNkwHyCr1",
+    "driveUrl": "https://drive.google.com/file/d/1kZtWdW6apvAxaqdO7-hejeZrNkwHyCr1/view"
+  },
+  {
+    "id": "493",
+    "xid": "2133810430674100702",
+    "title": "@RuruTs1818 成人向真人视频帖",
+    "category": "真人视频",
+    "model": "",
+    "source": "@RuruTs1818",
+    "sourceUrl": "https://x.com/RuruTs1818/status/2133810430674100702",
+    "image": "https://img.guopeng.ccwu.cc/images/2133810430674100702_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2133810430674100702_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2133810430674100702.mp4",
+    "blurb": "成人向真人视频帖（约 2 分 9 秒），正文为作品简介与标签，评论中未见提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.23",
+    "driveId": "1cUZ16T1H22i9bdC63YUrbCuMKVuzjzmd",
+    "driveUrl": "https://drive.google.com/file/d/1cUZ16T1H22i9bdC63YUrbCuMKVuzjzmd/view"
+  },
+  {
+    "id": "494",
+    "xid": "2133026843590812107",
+    "title": "@nnjzybr 成人向真人视频帖",
+    "category": "真人视频",
+    "model": "",
+    "source": "@nnjzybr",
+    "sourceUrl": "https://x.com/nnjzybr/status/2133026843590812107",
+    "image": "https://img.guopeng.ccwu.cc/images/2133026843590812107_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2133026843590812107_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2133026843590812107.mp4",
+    "blurb": "成人向真人视频帖（约 38 秒），正文为剧情描述与标签，评论中未见提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.23",
+    "driveId": "1lYE75LwiMpJh0OueDUtVV_uUauXqQ32h",
+    "driveUrl": "https://drive.google.com/file/d/1lYE75LwiMpJh0OueDUtVV_uUauXqQ32h/view"
+  },
+  {
+    "id": "495",
+    "xid": "2129560042764689468",
+    "title": "@sny1025 成人向真人视频帖",
+    "category": "真人视频",
+    "model": "",
+    "source": "@sny1025",
+    "sourceUrl": "https://x.com/sny1025/status/2129560042764689468",
+    "image": "https://img.guopeng.ccwu.cc/images/2129560042764689468_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2129560042764689468_0.jpg"
+    ],
+    "videoUrl": "https://img.guopeng.ccwu.cc/videos/2129560042764689468.mp4",
+    "blurb": "成人向真人视频帖（约 16 秒），正文为剧情描述，评论中未见提示词，仅存视频。",
+    "prompt": "",
+    "nsfw": true,
+    "addedAt": "2026.12.23",
+    "driveId": "1SXwvkLcZS0ayvyZpLglVeh7sDnQ-UKMn",
+    "driveUrl": "https://drive.google.com/file/d/1SXwvkLcZS0ayvyZpLglVeh7sDnQ-UKMn/view"
   }
 ];
