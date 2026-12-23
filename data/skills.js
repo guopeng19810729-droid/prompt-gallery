@@ -966,5 +966,16 @@ window.SKILLS = [
     "blurb": "@0xluffy_eth 推荐 GitHub 项目 51bodila/all-uncensored-ai（号称无审查 AI），称再见 Anthropic、OpenAI 和 Google。链接：https://github.com/51bodila/all-uncensored-ai",
     "video": false,
     "addedAt": "2026.12.20"
+  },
+  {
+    "id": "2135362366200234136",
+    "title": "6 个 Muse 视频创作神器：1500+ 提示词与分镜运镜",
+    "author": "@lwssfxhj",
+    "name": "小洛~(努力赚钱)",
+    "url": "https://x.com/lwssfxhj/status/2135362366200234136",
+    "group": "视频与出图Skill",
+    "blurb": "整理 6 个 Muse 视频创作资源（提示词大全、氛围人像、真实案例、导演思维、视频 Skill、剧组协作），文末附一段雨夜回眸示例提示词。无媒体，属资源整理而非纯提示词，归入技巧页。",
+    "video": false,
+    "addedAt": "2026.12.24"
   }
 ];

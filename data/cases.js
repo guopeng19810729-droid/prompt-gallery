@@ -10066,5 +10066,25 @@ window.GALLERY_CASES = [
     "addedAt": "2026.12.23",
     "driveId": "1SXwvkLcZS0ayvyZpLglVeh7sDnQ-UKMn",
     "driveUrl": "https://drive.google.com/file/d/1SXwvkLcZS0ayvyZpLglVeh7sDnQ-UKMn/view"
+  },
+  {
+    "id": "496",
+    "xid": "2135238990110572901",
+    "title": "谷歌 Antigravity 手机 App 上线，自带云电脑",
+    "category": "AI工具",
+    "model": "",
+    "source": "@fzc8848848",
+    "sourceUrl": "https://x.com/fzc8848848/status/2135238990110572901",
+    "image": "https://img.guopeng.ccwu.cc/images/2135238990110572901_0.jpg",
+    "images": [
+      "https://img.guopeng.ccwu.cc/images/2135238990110572901_0.jpg"
+    ],
+    "videoUrl": "",
+    "blurb": "谷歌 Antigravity 手机 App 上线，自带云端虚拟机（Ubuntu 24.04，4 核 Xeon、15G 内存、98G 硬盘，预装 Python/Node/Rust/Java）。配图无提示词，评论中未见提示词。",
+    "prompt": "",
+    "nsfw": false,
+    "addedAt": "2026.12.24",
+    "driveId": "1kyFRYleBpaTiF0zFk0FD30eHrVAGy7Sk",
+    "driveUrl": "https://drive.google.com/file/d/1kyFRYleBpaTiF0zFk0FD30eHrVAGy7Sk/view"
   }
 ];
